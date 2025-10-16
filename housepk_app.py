@@ -100,6 +100,7 @@ def api_predict():
                 return {"error": f"Invalid numeric value for {feat}: {val}"}, 400
     X = np.array(row).reshape(1, -1)
     pred = model.predict(X)[0]
+    print("heheh")
     return {"prediction": float(pred)}
 
 if __name__ == "__main__":
